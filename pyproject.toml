@@ -14,6 +14,11 @@ authors = [
 ]
 keywords = ["cli", "self-hosted", "game-server", "backup", "automation"]
 
+[project.urls]
+Homepage = "https://github.com/kazukii22/serverforge-cli"
+Repository = "https://github.com/kazukii22/serverforge-cli"
+Issues = "https://github.com/kazukii22/serverforge-cli/issues"
+
 [project.scripts]
 serverforge = "serverforge:main"
 
