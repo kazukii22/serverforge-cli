@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serverforge-cli"
+version = "0.2.0"
+description = "A lightweight, zero-dependency CLI for automated game server provisioning, backups, and config validation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "kazukii22" }
+]
+keywords = ["cli", "self-hosted", "game-server", "backup", "automation"]
+
+[project.scripts]
+serverforge = "serverforge:main"
+
+[tool.setuptools]
+py-modules = ["serverforge"]
